@@ -1,0 +1,10 @@
+name = "MyPkg102"
+uuid = "0111afdc-3403-4a5b-b898-bde92f712d1e"
+authors = ["Shuhei Ohno"]
+version = "0.0.1"
+
+[compat]
+julia = "1.12"
+
+[workspace]
+projects = ["test", "docs"]

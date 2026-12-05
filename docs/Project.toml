@@ -1,0 +1,6 @@
+[deps]
+MyPkg102 = "0111afdc-3403-4a5b-b898-bde92f712d1e"
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+
+[compat]
+Documenter = "1.9"
